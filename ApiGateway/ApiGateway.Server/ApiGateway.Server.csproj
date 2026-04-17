@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+        <PackageId>ApiGateway.Server</PackageId>
+        <RootNamespace>Manager.ApiGateway.Server</RootNamespace>
+        <AssemblyName>Manager.ApiGateway.Server</AssemblyName>
+        <UserSecretsId>a8c0e84a-d2fe-4386-adcc-5589e45f1b12</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.11" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.4"/>
+        <PackageReference Include="Yarp.ReverseProxy" Version="2.3.0" />
+    </ItemGroup>
+    
+    <ItemGroup>
+        <ProjectReference Include="..\..\Core\Manager.Core.Caching\Manager.Core.Caching.csproj" />
+        <ProjectReference Include="..\..\Core\Manager.Core.HostApp\Manager.Core.HostApp.csproj" />
+        <ProjectReference Include="..\..\Core\Manager.Core.Logging\Manager.Core.Logging.csproj"/>
+        <ProjectReference Include="..\..\Core\Manager.Core\Manager.Core.csproj"/>
+        <ProjectReference Include="..\..\RecipientService\RecipientService.Client\RecipientService.Client.csproj" />
+    </ItemGroup>
+
+</Project>
